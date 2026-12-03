@@ -32,4 +32,4 @@ Foi testada uma solicitação de segunda via de boleto. A execução terminou co
 
 ## Segurança e acesso
 
-Este repositório é **público**. As credenciais permanecem configuradas na instância n8n e não foram incluídas no JSON. Convites de edição foram enviados a dois colegas e aguardam aceite.
+Este repositório é **público**. As credenciais permanecem configuradas na instância n8n e não foram incluídas no JSON. Convites de edição foram enviados a três colegas e aguardam aceite.
